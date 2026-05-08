@@ -2,6 +2,9 @@
 
 An AI-powered automation workflow built using n8n that automates the complete process of generating AI videos, publishing them to YouTube, and tracking engagement analytics.
 
+![Workflow Overview](images/Complete%20Flow.png)
+
+🚀 The workflow automates the entire AI content pipeline from prompt generation to YouTube analytics tracking.
 ---
 
 ## 🚀 Features
@@ -60,9 +63,6 @@ The workflow is designed as a multi-stage AI automation pipeline that handles:
 
 ## 📷 Workflow Screenshots
 
-### Full Workflow Overview
-![Workflow Overview](images/Complete%20Flow.png)
-
 ### Phase 1 — Data Extraction & Prompt Preparation
 ![Phase 1](images/Phase%201.png)
 
@@ -74,6 +74,15 @@ The workflow is designed as a multi-stage AI automation pipeline that handles:
 
 ---
 
+## 🔮 Future Improvements
+
+- Multi-platform publishing
+- Advanced analytics dashboard
+- AI thumbnail generation
+- Automated trend analysis
+
+---
+
 ## 📌 Project Status
 
-✅ Actively used and continuously improved.
+✅ Production-style workflow under continuous development and optimization.
