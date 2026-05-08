@@ -47,7 +47,18 @@ An AI-powered automation workflow built using n8n that automates the complete pr
 
 ---
 
-## ## 📷 Workflow Screenshots
+## 🧠 System Architecture
+
+The workflow is designed as a multi-stage AI automation pipeline that handles:
+- Data extraction and preprocessing
+- AI prompt engineering
+- AI video generation
+- Automated publishing
+- Analytics and engagement tracking
+
+---
+
+## 📷 Workflow Screenshots
 
 ### Full Workflow Overview
 ![Workflow Overview](images/Complete%20Flow.png)
